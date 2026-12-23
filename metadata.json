@@ -1,0 +1,6 @@
+{
+  "name": "POLYGLOT",
+  "description": "Multilingual Telegram translation bot and live control studio supporting 35 languages for text, voice, image, and document translation with automatic source language detection.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
